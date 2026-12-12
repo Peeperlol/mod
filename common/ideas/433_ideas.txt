@@ -1,0 +1,69 @@
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+ideas = {
+    country = {
+    }
+}
+
+ideas = {
+    country = {
+        trozkii_idea = {
+            picture = GFX_goal_3434_new_gfx_asset
+            allowed = {
+                always = yes
+                has_idea = idea_id
+            }
+            modifier = {
+                political_power_gain = 0.25
+                army_attack_factor = 0.015
+                defence = 0.015
+            }
+        }
+    }
+}

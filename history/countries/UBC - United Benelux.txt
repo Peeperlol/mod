@@ -1,0 +1,21 @@
+capital = 6
+set_research_slots = 2
+set_convoys = 150
+set_stability = 0.5
+set_war_support = 0.1
+recruit_character = ubc_character_1
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1936.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 10
+    fascism = 0
+    communism = 10
+    neutrality = 80
+    neocolonialism = 0
+}

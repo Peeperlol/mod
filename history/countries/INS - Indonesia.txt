@@ -1,0 +1,23 @@
+capital = 1058
+set_research_slots = 2
+set_convoys = 25
+set_stability = 0.55
+set_war_support = 0.2
+
+# Additional starting history effects
+set_cosmetic_tag = ADU
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = democratic
+    last_election = "1933.4.26"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 54
+    fascism = 3
+    communism = 9
+    neutrality = 34
+    neocolonialism = 0
+}

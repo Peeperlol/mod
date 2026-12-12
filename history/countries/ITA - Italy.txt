@@ -1,0 +1,21 @@
+capital = 2
+set_research_slots = 4
+set_convoys = 200
+set_stability = 0.6
+set_war_support = 0.5
+recruit_character = ita_leader_1
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1934.3.26"
+    election_frequency = 60
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 20
+    fascism = 73
+    communism = 2
+    neutrality = 5
+    neocolonialism = 0
+}

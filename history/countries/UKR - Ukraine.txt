@@ -1,0 +1,21 @@
+capital = 78
+set_research_slots = 2
+set_convoys = 15
+set_stability = 0.5
+set_war_support = 0.2
+recruit_character = ukr_leaderneu_1
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1936.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 17
+    fascism = 3
+    communism = 8
+    neutrality = 72
+    neocolonialism = 0
+}

@@ -1,0 +1,21 @@
+capital = 271
+set_research_slots = 3
+set_convoys = 5
+set_stability = 0.5
+set_war_support = 0.5
+recruit_character = eth_leaderdem_1
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = democratic
+    last_election = "1936.1.1"
+    election_frequency = 72
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 0
+    fascism = 0
+    communism = 0
+    neutrality = 100
+    neocolonialism = 0
+}

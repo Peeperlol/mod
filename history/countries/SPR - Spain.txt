@@ -1,0 +1,20 @@
+capital = 41
+set_research_slots = 0
+set_convoys = 0
+set_stability = 0
+set_war_support = 0
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = democratic
+    last_election = "1933.2.16"
+    election_frequency = 36
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 0
+    fascism = 0
+    communism = 0
+    neutrality = 100
+    neocolonialism = 0
+}

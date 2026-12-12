@@ -1,0 +1,45 @@
+focus_tree = {
+    id = iberia_focus_tree
+    default = no
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000
+            tag = IBR
+        }
+    }
+    continuous_focus_position = { x = 34 y = 942 }
+
+    focus = {
+        id = 3434_iberia_focus_tree_focus_1
+        icon = GFX_goal_3434_3434_iberia_focus_tree_focus_1
+        x = 0
+        y = 1
+        cost = 1
+        completion_reward = {
+            add_political_power = 50
+                                                                                                                                                            declare_war_on = {
+                                                                                                                                                                target = FRA
+                                                                                                                                                                type = puppet_wargoal_focus
+                                                                                                                                                            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+
+    focus = {
+        id = 3434_iberia_focus_tree_focus_2
+        icon = GFX_goal_3434_new_gfx_asset
+        x = 0
+        y = 2
+        cost = 5
+        prerequisite = { focus = 3434_iberia_focus_tree_focus_1 }
+        completion_reward = {
+            add_political_power = 50
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+}

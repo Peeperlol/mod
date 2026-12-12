@@ -1,0 +1,22 @@
+433_balance_1_decisions_1 = {
+    icon = generic_political_actions
+    visible_when_empty = yes
+    allowed = {
+        always = yes
+    }
+    visible = {
+        always = yes
+    }
+}
+
+3434_balance_1_decisions_1 = {
+    icon = generic_political_actions
+    visible_when_empty = yes
+    allowed = {
+        always = yes
+    }
+    visible = {
+        always = yes
+    }
+}
+

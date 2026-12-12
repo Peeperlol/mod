@@ -1,0 +1,296 @@
+characters = {
+    ibr_leadertroz_1 = {
+        name = ibr_leadertroz_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ibr_leadertroz_1
+                small = GFX_idea_3434_ibr_leadertroz_1
+            }
+        }
+        country_leader = {
+            ideology = marxism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    mor_leadertroz_1 = {
+        name = mor_leadertroz_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_mor_leadertroz_1
+                small = GFX_idea_433_mor_leaderCOM_1
+            }
+        }
+        country_leader = {
+            ideology = marxism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    alg_leadertroz_1 = {
+        name = alg_leadertroz_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_433_alg_character_1
+                small = GFX_idea_433_alg_character_1
+            }
+        }
+        country_leader = {
+            ideology = marxism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    tun_leadertroz_1 = {
+        name = tun_leadertroz_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_433_tun_character_1
+                small = GFX_idea_433_tun_character_1
+            }
+        }
+        country_leader = {
+            ideology = marxism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    pnr_leaderneu_1 = {
+        name = pnr_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_pnr_leaderneu_1
+                small = GFX_idea_3434_pnr_leader_1
+            }
+        }
+        country_leader = {
+            ideology = oligarchism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ukr_leaderneu_1 = {
+        name = ukr_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ukr_leaderneu_1
+                small = GFX_idea_3434_ukr_leader_1
+            }
+        }
+        country_leader = {
+            ideology = oligarchism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    gil_leaderneu_1 = {
+        name = gil_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_gil_leaderneu_1
+                small = GFX_idea_3434_gil_character_neu1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ita_leader_1 = {
+        name = ita_leader_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ita_leader_1
+                small = GFX_idea_3434_ita_leader_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    bur_senate_leaderneu1 = {
+        name = bur_senate_leaderneu1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_3434_bur_senate_leader1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ger_leaderbneu_1 = {
+        name = ger_leaderbneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ger_leaderbneu_1
+                small = GFX_idea_3434_ger_character_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ubc_character_1 = {
+        name = ubc_character_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ubc_character_1
+                small = GFX_idea_3434_ubc_character_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ubl_leaderneu_1 = {
+        name = ubl_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ubl_leaderneu_1
+                small = GFX_idea_3434_ubl_leaderneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    rpt_leaderneo_1 = {
+        name = rpt_leaderneo_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_unknown
+                small = GFX_idea_unknown
+            }
+        }
+        country_leader = {
+            ideology = totalitarianism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ily_leadernneu_1 = {
+        name = ily_leadernneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ily_leadernneu_1
+                small = GFX_idea_3434_ily_leadernneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    ieg_leaderneu_1 = {
+        name = ieg_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_ieg_leaderneu_1
+                small = GFX_idea_3434_ieg_leaderneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    eth_leaderdem_1 = {
+        name = eth_leaderdem_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_eth_leaderdem_1
+                small = GFX_idea_3434_eth_leaderdem_1
+            }
+        }
+        country_leader = {
+            ideology = conservatism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    gea_leaderneu_1 = {
+        name = gea_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_gea_leaderneu_1
+                small = GFX_idea_3434_gea_leaderneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    gwa_character_1 = {
+        name = gwa_character_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_gwa_character_1
+                small = GFX_idea_3434_gwa_character_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    vol_character_1 = {
+        name = vol_character_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_vol_character_1
+                small = GFX_idea_3434_vol_character_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    sco_leaderneu_1 = {
+        name = sco_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_sco_leaderneu_1
+                small = GFX_idea_3434_sco_leaderneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+    eng_leaderneu_1 = {
+        name = eng_leaderneu_1
+        portraits = {
+            civilian = {
+                large = GFX_portrait_3434_eng_leaderneu_1
+                small = GFX_idea_3434_eng_leaderneu_1
+            }
+        }
+        country_leader = {
+            ideology = despotism
+            expire = "1965.1.1"
+            id = -1
+        }
+    }
+}

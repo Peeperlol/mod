@@ -1,0 +1,34 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_portrait_433_ibr_trozkist_1
+        texturefile = "gfx/leaders/IBR/433_ibr_trozkist_1_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_433_ibr_trozkist_1
+        texturefile = "gfx/leaders/IBR/433_ibr_trozkist_1_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_433_mor_leaderCOM_1
+        texturefile = "gfx/leaders/MOR/433_mor_leaderCOM_1_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_433_mor_leaderCOM_1
+        texturefile = "gfx/leaders/MOR/433_mor_leaderCOM_1_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_433_alg_character_1
+        texturefile = "gfx/leaders/ALG/433_alg_character_1_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_433_alg_character_1
+        texturefile = "gfx/leaders/ALG/433_alg_character_1_small.dds"
+    }
+    spriteType = {
+        name = GFX_portrait_433_tun_character_1
+        texturefile = "gfx/leaders/TUN/433_tun_character_1_large.dds"
+    }
+    spriteType = {
+        name = GFX_idea_433_tun_character_1
+        texturefile = "gfx/leaders/TUN/433_tun_character_1_small.dds"
+    }
+}

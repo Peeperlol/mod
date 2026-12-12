@@ -1,0 +1,74 @@
+433_balance_1_decisions_1 = {
+    433_balance_1_support_left_1 = {
+        icon = generic_political_discourse
+        cost = 25
+        days_re_enable = 30
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = no
+        }
+        available = {
+            always = yes
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+    433_balance_1_support_right_1 = {
+        icon = generic_political_discourse
+        cost = 25
+        days_re_enable = 30
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = no
+        }
+        available = {
+            always = yes
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+}
+
+3434_balance_1_decisions_1 = {
+    3434_balance_1_support_left_1 = {
+        icon = generic_political_discourse
+        cost = 25
+        days_re_enable = 30
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = no
+        }
+        available = {
+            always = yes
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+    3434_balance_1_support_right_1 = {
+        icon = generic_political_discourse
+        cost = 25
+        days_re_enable = 30
+        allowed = {
+            always = yes
+        }
+        visible = {
+            always = no
+        }
+        available = {
+            always = yes
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+}
+

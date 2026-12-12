@@ -1,0 +1,25 @@
+capital = 41
+set_research_slots = 3
+set_convoys = 250
+set_stability = 0.5
+set_war_support = 0.25
+recruit_character = ibr_leadertroz_1
+
+# Additional starting history effects
+promote_character = ibr_trozkist_1
+add_ideas = trozkii_idea
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = communism
+    last_election = "1935.1.1"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 10
+    fascism = 0
+    communism = 90
+    neutrality = 0
+    neocolonialism = 0
+}

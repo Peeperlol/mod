@@ -1,0 +1,43 @@
+capital = 64
+set_research_slots = 4
+set_convoys = 200
+set_stability = 0.5
+set_war_support = 0.3
+recruit_character = ger_leaderbneu_1
+
+# Additional starting history effects
+create_faction_from_template = Mitteleuropa
+add_to_faction = GER
+add_to_faction = BUR
+add_to_faction = PNR
+add_to_faction = UBL
+add_to_faction = UKR
+add_to_faction = GIL
+add_to_faction = ILY
+add_to_faction = IEG
+add_to_faction = ITA
+add_to_faction = UBC
+add_to_faction = GEA
+add_to_faction = GWA
+add_to_faction = PAL
+add_to_faction = JOR
+add_to_faction = SYR
+add_to_faction = IRQ
+add_to_faction = LEB
+add_to_faction = GMS
+add_to_faction = GSI
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1933.3.5"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 10
+    fascism = 5
+    communism = 5
+    neutrality = 80
+    neocolonialism = 0
+}

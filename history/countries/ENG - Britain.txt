@@ -1,0 +1,21 @@
+capital = 126
+set_research_slots = 3
+set_convoys = 250
+set_stability = 0.6
+set_war_support = 0.1
+recruit_character = eng_leaderneu_1
+
+# Politics selected in the builder
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1935.11.14"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    democratic = 40
+    fascism = 30
+    communism = 30
+    neutrality = 0
+    neocolonialism = 0
+}

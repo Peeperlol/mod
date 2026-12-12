@@ -1,0 +1,584 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            ALG = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            MOR = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            TUN = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            IBR = {
+                set_autonomy = {
+                    target = ALG
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = MOR
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = TUN
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+            }
+            ALG = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+            MOR = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+            TUN = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+        }
+        effect = {
+            AST = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            INS = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            JOR = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            LEB = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            MAL = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            PAL = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            RAJ = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            SYR = {
+                set_variable = {
+                    hmb_3434_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+                set_variable = {
+                    hmb_3434_starting_subject_popularity_4 = party_popularity_100@neocolonialism
+                }
+            }
+            ENG = {
+                set_autonomy = {
+                    target = PAL
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = JOR
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = RAJ
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = MAL
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = AST
+                    autonomy_state = autonomy_free
+                }
+            }
+            FRA = {
+                set_autonomy = {
+                    target = SYR
+                    autonomy_state = autonomy_free
+                }
+                set_autonomy = {
+                    target = LEB
+                    autonomy_state = autonomy_free
+                }
+            }
+            HOL = {
+                set_autonomy = {
+                    target = INS
+                    autonomy_state = autonomy_free
+                }
+            }
+            AST = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            INS = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            JOR = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            LEB = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            MAL = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            PAL = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            RAJ = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+            SYR = {
+                set_politics = {
+                    ruling_party = var:hmb_3434_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_3434_starting_subject_popularity_0
+                    fascism = hmb_3434_starting_subject_popularity_1
+                    communism = hmb_3434_starting_subject_popularity_2
+                    neutrality = hmb_3434_starting_subject_popularity_3
+                    neocolonialism = hmb_3434_starting_subject_popularity_4
+                }
+                clear_variable = hmb_3434_starting_subject_ruling
+                clear_variable = hmb_3434_starting_subject_popularity_0
+                clear_variable = hmb_3434_starting_subject_popularity_1
+                clear_variable = hmb_3434_starting_subject_popularity_2
+                clear_variable = hmb_3434_starting_subject_popularity_3
+                clear_variable = hmb_3434_starting_subject_popularity_4
+            }
+        }
+        effect = {
+            ALG = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            MOR = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            TUN = {
+                set_variable = {
+                    hmb_433_starting_subject_ruling = current_party_ideology_group
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_0 = party_popularity_100@democratic
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_1 = party_popularity_100@fascism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_2 = party_popularity_100@communism
+                }
+                set_variable = {
+                    hmb_433_starting_subject_popularity_3 = party_popularity_100@neutrality
+                }
+            }
+            IBR = {
+                set_autonomy = {
+                    target = ALG
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = MOR
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+                set_autonomy = {
+                    target = TUN
+                    autonomy_state = autonomy_dominion
+                    freedom_level = 0
+                }
+            }
+            ALG = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+            MOR = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+            TUN = {
+                set_politics = {
+                    ruling_party = var:hmb_433_starting_subject_ruling
+                }
+                set_popularities = {
+                    democratic = hmb_433_starting_subject_popularity_0
+                    fascism = hmb_433_starting_subject_popularity_1
+                    communism = hmb_433_starting_subject_popularity_2
+                    neutrality = hmb_433_starting_subject_popularity_3
+                }
+                clear_variable = hmb_433_starting_subject_ruling
+                clear_variable = hmb_433_starting_subject_popularity_0
+                clear_variable = hmb_433_starting_subject_popularity_1
+                clear_variable = hmb_433_starting_subject_popularity_2
+                clear_variable = hmb_433_starting_subject_popularity_3
+            }
+        }
+    }
+}
